@@ -28,11 +28,7 @@
   A real-time voice fraud intelligence platform featuring multi-layer acoustic and spectral analysis, live call risk monitoring, and support for Indian regional accents.
   `PyTorch` • `FastAPI` • `WebSockets` • `React`
 
-- **🛡️ SHIELD (Brahmastra AI)**
-  A multi-layered ML and agentic AI architecture designed to detect suspicious financial transactions and mule account networks.
-  `XGBoost` • `GraphRAG` • `Neo4j` • `LangGraph`
-
-- **🤖 Aline.AI** — *RIFT 2026 24-Hour Hackathon*
+- **🤖 Aline.AI** 
   An autonomous CI/CD healing agent that detects pipeline failures, diagnoses root causes, and proposes automated fixes through an interactive dashboard.
   `LangGraph` • `Groq` • `React`
 

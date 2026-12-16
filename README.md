@@ -16,22 +16,49 @@
 
 ---
 
-## Key Projects
+## 🚀 Featured Projects
 
- ***🤖 Teacher Insight Engine***
-- A comprehensive dashboard application that enables educators to efficiently track student data and performance metrics using fast backend APIs.
+### 🤖 AI, Machine Learning & Agentic Systems
 
-***🏥 Hospital Management System***
-- A scalable full-stack healthcare platform designed to securely streamline patient records, doctor appointments, and daily hospital operations.
+- **🎓 Teacher Insight Engine (TIE)**
+  An audio and NLP AI coaching platform that analyzes classroom sessions, tracks performance metrics, and delivers actionable educator feedback.
+  `Python` • `FastAPI` • `React` • `Gemini API`
 
-***🚨 Sentinel***
-- A rapid crisis response platform prototype built for hotels and multi-floor venues, providing real-time navigation and safety solutions during emergencies.
+- **🎙️ Voxtrace (Voice Fraud Detection)**
+  A real-time voice fraud intelligence platform featuring multi-layer acoustic and spectral analysis, live call risk monitoring, and support for Indian regional accents.
+  `PyTorch` • `FastAPI` • `WebSockets` • `React`
 
-***🧠 Quiz Master Project***
-- An interactive web application for dynamically creating, managing, and attempting quizzes, featuring real-time scoring and a seamless user experience.
+- **🛡️ SHIELD (Brahmastra AI)**
+  A multi-layered ML and agentic AI architecture designed to detect suspicious financial transactions and mule account networks.
+  `XGBoost` • `GraphRAG` • `Neo4j` • `LangGraph`
 
-***📊 ML Predictive Pipelines***
-- End-to-end machine learning models utilizing advanced algorithms like LightGBM and XGBoost, optimized for accurate data categorization and pattern analysis in large datasets.
+- **🤖 Aline.AI** — *RIFT 2026 24-Hour Hackathon*
+  An autonomous CI/CD healing agent that detects pipeline failures, diagnoses root causes, and proposes automated fixes through an interactive dashboard.
+  `LangGraph` • `Groq` • `React`
+
+- **📊 ML Predictive Pipelines**
+  End-to-end machine learning and forecasting workflows covering multi-class text/tabular classification, demand forecasting, and anomaly detection (including Aadhaar enrollment/update anomaly analysis for UIDAI Data Hackathon 2026).
+  `LightGBM` • `XGBoost` • `Scikit-Learn` • `TF-IDF` • `Pandas`
+
+---
+
+### 🌐 Full-Stack & Web Applications
+
+- **🚨 Sentinel**
+  A real-time emergency coordination and crisis response platform for hotels and multi-floor venues, providing live navigation and safety management during emergencies.
+  `React` • `Vite` • `TypeScript` • `Tailwind CSS` • `Node.js` • `Express` • `Firebase` • `Google Generative AI`
+
+- **🤝 MentorBridge**
+  A student-alumni mentoring platform built with role-based dashboards, streamlined session scheduling, and Google Meet integration.
+  `React` • `Vite` • `FastAPI`
+
+- **🏥 Cure One — Hospital Management System**
+  A full-stack healthcare platform designed to securely streamline patient records, doctor appointments, and daily hospital operations.
+  `Flask` • `SQLite` • `Vue.js` • `Bootstrap`
+  
+- **🧠 Quiz Master**
+  An interactive web application for dynamically creating, managing, and attempting quizzes with real-time scoring and a responsive interface.
+  `Full-Stack Web` • `Real-Time Scoring`
 
 ---
 
